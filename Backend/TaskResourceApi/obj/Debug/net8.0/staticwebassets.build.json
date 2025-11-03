@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "9D3Y7zdk4uSyru0WeEDEQlOZe62W8uYdhFYuyLqP7Ho=",
+  "Source": "TaskResourceApi",
+  "BasePath": "_content/TaskResourceApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

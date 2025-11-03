@@ -1,0 +1,81 @@
+# General .gitignore for .NET + React (Frontend + Backend)
+
+# -------------------------------
+# .NET Core / ASP.NET Core (Backend)
+# -------------------------------
+## Ignore the bin and obj folders
+/Backend/bin/
+/Backend/obj/
+
+# User-specific files
+*.user
+*.vspscc
+/Backend/.vscode/
+
+# ASP.NET Core environment settings files
+/Backend/appsettings.Development.json
+/Backend/appsettings.Production.json
+/Backend/appsettings.Staging.json
+
+# ASP.NET Core logs
+/Backend/logs
+
+# .NET Core tools
+/Backend/.vscode/
+
+# -------------------------------
+# React (Frontend)
+# -------------------------------
+# Node modules (for React app)
+/Frontend/node_modules/
+
+# React build artifacts
+/Frontend/build/
+/Frontend/dist/
+
+# Yarn v2 files (if using Yarn)
+/Frontend.yarn/
+/Frontend.pnp.*
+
+# Dependency directories and lock files
+/Frontend/npm-debug.log*
+/Frontend/yarn-debug.log*
+/Frontend/yarn-error.log*
+/Frontend/package-lock.json
+/Frontend/yarn.lock
+
+# React environment files (for secrets)
+.Frontend/.env
+.Frontend/.env.local
+.Frontend/.env.*.local
+
+# -------------------------------
+# Other files to ignore
+# -------------------------------
+
+# .env files containing sensitive info
+.env
+.env.local
+.env.*.local
+
+# Dockerfiles if not needed for versioning
+Dockerfile
+docker-compose.yml
+
+# macOS files
+.DS_Store
+
+# Windows files
+Thumbs.db
+ehthumbs.db
+
+# JetBrains IDEs (IntelliJ IDEA, PhpStorm, etc.)
+.idea/
+
+# VSCode settings
+.vscode/
+
+# Other general IDE files
+*.suo
+*.userosscache
+*.sln.docstates
